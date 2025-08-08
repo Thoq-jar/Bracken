@@ -1,0 +1,4 @@
+(library
+ (public_name bracken.codegen)
+ (name codegen)
+ (libraries bracken.parser))

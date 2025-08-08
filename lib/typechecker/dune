@@ -1,0 +1,4 @@
+(library
+ (public_name bracken.typechecker)
+ (name typechecker)
+ (libraries bracken.parser))

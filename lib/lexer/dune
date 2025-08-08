@@ -1,0 +1,5 @@
+(library
+ (name lexer)
+ (public_name bracken.lexer)
+ (modules token lexer)
+ (wrapped true))

@@ -1,0 +1,5 @@
+(library
+ (name bracken)
+ (public_name bracken)
+ (libraries bracken.lexer bracken.parser bracken.typechecker bracken.codegen)
+ (modules bracken))
